@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Premium Dark Rounded Background -->
+  <rect width="256" height="256" rx="64" fill="#0a0a0c" />
+  <!-- Inner ring gradient for pop -->
+  <rect width="248" height="248" x="4" y="4" rx="60" fill="none" stroke="#3f3f46" stroke-width="4" />
+  
+  <!-- White Aperture Icon (Scaled slightly for better padding) -->
+  <g transform="translate(32, 32) scale(0.75)">
+    <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM173.66,98.34a8,8,0,0,1,0,11.32l-64,64a8,8,0,0,1-11.32-11.32l64-64A8,8,0,0,1,173.66,98.34Z" fill="#ffffff" />
+    <!-- Lens elements for 'Vault' / 'Camera' feel -->
+    <circle cx="128" cy="128" r="32" fill="none" stroke="#ffffff" stroke-width="16" />
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="aura-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b490fa" />
+      <stop offset="50%" stop-color="#6c3ce0" />
+      <stop offset="100%" stop-color="#e03c8a" />
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Dark aesthetic background -->
+  <rect width="256" height="256" rx="60" fill="#121218" />
+  
+  <!-- Outer subtle glowing ring -->
+  <rect width="250" height="250" x="3" y="3" rx="57" fill="none" stroke="url(#aura-grad)" stroke-width="2" opacity="0.4" />
+  
+  <!-- Ambient background glow -->
+  <circle cx="128" cy="128" r="80" fill="url(#aura-grad)" opacity="0.15" filter="blur(20px)" />
+
+  <!-- Music Notes icon with gradient and glow -->
+  <path d="M213.92,74.62l-80-32A8,8,0,0,0,124,44v2.09l-7.92-3.17A8,8,0,0,0,104,50V169.15A32,32,0,1,0,120,196V93.09l64,25.59V193.15A32,32,0,1,0,200,220V80A8,8,0,0,0,213.92,74.62ZM88,208a16,16,0,1,1,16-16A16,16,0,0,1,88,208Zm32-132.09v12.38l-16-6.4V69.51ZM168,232a16,16,0,1,1,16-16A16,16,0,0,1,168,232Zm32-52.09L120,147.91V60.09l80,32Z" fill="url(#aura-grad)" filter="url(#glow)"/>
+</svg>
